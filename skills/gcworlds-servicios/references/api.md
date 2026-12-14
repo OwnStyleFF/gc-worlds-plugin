@@ -32,7 +32,7 @@ Base: `https://app.gcworlds.com/api`. Salvo donde se indica, todo requiere sesi�
 ## Cuenta
 | Método | Ruta | Uso |
 |---|---|---|
-| GET | `/account/profile` | Perfil; `githubLinked` y `hasGithubToken` |
+| GET | `/account/profile` | Perfil: `role`, `plan`, `githubLinked`, `hasGithubToken` |
 | POST | `/account/link-github` | Lo usa el panel tras la autorización de GitHub; no lo llames a mano |
 | POST | `/account/unlink-github` | Desvincular (confirmación) |
 
@@ -85,3 +85,6 @@ Base: `https://app.gcworlds.com/api`. Salvo donde se indica, todo requiere sesi�
 | 409 | Ya existe o en uso | Propón otro nombre o subdominio |
 | 429 | Demasiadas peticiones | Espera antes de reintentar |
 | 5xx | Fallo del servidor | Reintenta una vez; si sigue, ofrece el reporte |
+
+## Equipo de GC Worlds
+Rutas de soporte (`TECH`, `ADMIN`) y de administración (`ADMIN`): ver `roles-y-planes.md`.

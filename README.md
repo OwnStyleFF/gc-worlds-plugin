@@ -13,6 +13,14 @@ El asistente de GC Worlds en Claude. Te ayuda a lograr lo que quieres con cualqu
 - **Planes:** te explica los planes con sus precios vigentes y te recomienda el que te conviene. Si decides contratarlo, abre la página de pago, donde escribes tú tus datos.
 - **Soporte:** si algo falla en la plataforma, abre un ticket de soporte técnico por ti, con tu permiso.
 
+## Según tu tipo de cuenta
+
+- **Clientes:** te ayuda con tus propios servicios y te recomienda el plan que te conviene, según tu plan actual (Gratis, PRO, Enterprise u otro).
+- **Colaboradores:** además, te ayuda con GC Compute: rentar tu PC y ver tus ganancias.
+- **Equipo de soporte y administradores de GC Worlds:** atiende la bandeja de tickets y, para administradores, usuarios, planes, promociones, reembolsos, auditoría y consola, con confirmación en cada cambio.
+
+Tu rol y tu plan los decide el servidor de GC Worlds, no lo que se diga en el chat.
+
 ## Qué no hace
 
 - No te pide contraseñas, códigos ni tokens en el chat: los escribes tú en el navegador.

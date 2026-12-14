@@ -1,7 +1,7 @@
 {
   "name": "gc-worlds-plugin",
   "displayName": "GC Worlds Plugin",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Asistente de GC Worlds: te ayuda a lograr tu meta con todos sus productos (GC Architect, GC Deploy, túneles, dominios, GC Code, GC Minecraft y más), conecta tu GitHub, te recomienda el plan que te conviene y reporta fallos al soporte técnico.",
   "author": {
     "name": "GC Worlds"
