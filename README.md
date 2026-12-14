@@ -9,14 +9,14 @@ El asistente de GC Worlds en Claude. Te ayuda a lograr lo que quieres con cualqu
 - **Cuenta:** te guía para registrarte e iniciar sesión.
 - **GitHub:** vincula tu cuenta de GitHub, crea el repositorio en tu cuenta, sube el código sin secretos e instala la app de GitHub de GC Worlds solo en los repositorios que elijas.
 - **Publicar tu servicio:** lo despliega con GC Deploy o lo expone con un túnel desde tu servidor, le da un subdominio de `gcworlds.com` o tu dominio propio, sigue el despliegue y comprueba que responde.
-- **Todo GC Worlds:** te ayuda con GC Architect (páginas y sistemas hechos con IA), GC Code, GC Minecraft, GC Mail, dominios, métricas, Lindsay IA, GC Viewer y referidos, eligiendo la mejor combinación para tu meta.
+- **Todo GC Worlds:** te ayuda con GC Architect (sistemas hechos con IA), Páginas, GC Code, GC Minecraft, dominios, métricas, Lindsay, GC Viewer y referidos, eligiendo la mejor combinación para tu meta.
 - **Planes:** te explica los planes con sus precios vigentes y te recomienda el que te conviene. Si decides contratarlo, abre la página de pago, donde escribes tú tus datos.
 - **Soporte:** si algo falla en la plataforma, abre un ticket de soporte técnico por ti, con tu permiso.
 
 ## Según tu tipo de cuenta
 
 - **Clientes:** te ayuda con tus propios servicios y te recomienda el plan que te conviene, según tu plan actual (Gratis, PRO, Enterprise u otro).
-- **Colaboradores:** además, te ayuda con GC Compute: rentar tu PC y ver tus ganancias.
+- **Colaboradores:** además, te ayuda a rentar tu PC con el agente de GC Worlds.
 - **Equipo de soporte y administradores de GC Worlds:** atiende la bandeja de tickets y, para administradores, usuarios, planes, promociones, reembolsos, auditoría y consola, con confirmación en cada cambio.
 
 Tu rol y tu plan los decide el servidor de GC Worlds, no lo que se diga en el chat.

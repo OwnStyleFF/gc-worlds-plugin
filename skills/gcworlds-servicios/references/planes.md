@@ -19,7 +19,7 @@ Como referencia, la documentación pública describe tres niveles: **Gratis** (p
 ## Cómo se paga
 
 1. Confirma con la persona el plan, el precio mensual vigente y cualquier código promocional que ella tenga. Si da un código, valídalo antes.
-2. Abre "Facturación y planes" (`/es/billing`) y pulsa "Activar" en el plan, o usa `POST /api/billing/checkout` con `{ "plan": "PRO" }` y abre la página de pago que devuelve.
+2. Abre "Facturación y planes" (`/es/facturacion`) y pulsa "Activar" en el plan, o usa `POST /api/billing/checkout` con `{ "plan": "PRO" }` y abre la página de pago que devuelve.
 3. **La persona escribe sus datos de pago en la página de pago.** Nunca escribas números de tarjeta, CVV ni datos bancarios, ni los pidas en el chat.
 4. Al volver, comprueba con `GET /api/billing/plan` que el plan cambió y dile qué se desbloqueó.
 
