@@ -2,19 +2,22 @@
 
 # GC Worlds Plugin
 
-El asistente de GC Worlds en Claude. Te ayuda a crear tu cuenta, conectar tu GitHub, crear tu repositorio, publicar tu app o servicio en los servidores de GC Worlds y usar Lindsay IA, GC Viewer y los servicios que se lancen. Opera el panel contigo en el navegador integrado, paso a paso.
+El asistente de GC Worlds en Claude. Te ayuda a lograr lo que quieres con cualquier producto de GC Worlds: crear tu cuenta, conectar tu GitHub, crear tu repositorio, publicar tu app o servicio en los servidores de GC Worlds y usar Lindsay IA, GC Viewer y los servicios que se lancen. Opera el panel contigo en el navegador integrado, paso a paso.
 
 ## Qué hace
 
 - **Cuenta:** te guía para registrarte e iniciar sesión.
 - **GitHub:** vincula tu cuenta de GitHub, crea el repositorio en tu cuenta, sube el código sin secretos e instala la app de GitHub de GC Worlds solo en los repositorios que elijas.
 - **Publicar tu servicio:** lo despliega con GC Deploy o lo expone con un túnel desde tu servidor, le da un subdominio de `gcworlds.com` o tu dominio propio, sigue el despliegue y comprueba que responde.
+- **Todo GC Worlds:** te ayuda con GC Architect (páginas y sistemas hechos con IA), GC Code, GC Minecraft, GC Mail, dominios, métricas, Lindsay IA, GC Viewer y referidos, eligiendo la mejor combinación para tu meta.
+- **Planes:** te explica los planes con sus precios vigentes y te recomienda el que te conviene. Si decides contratarlo, abre la página de pago, donde escribes tú tus datos.
 - **Soporte:** si algo falla en la plataforma, abre un ticket de soporte técnico por ti, con tu permiso.
 
 ## Qué no hace
 
 - No te pide contraseñas, códigos ni tokens en el chat: los escribes tú en el navegador.
 - No crea, sube, despliega, borra ni paga nada sin que confirmes esa acción.
+- No escribe datos de tarjeta ni presiona para que pagues: si dices que no, te sigue ayudando igual.
 - No accede a cuentas, repositorios ni datos de otros usuarios.
 - No sube secretos a GitHub: van en las variables de entorno de GC Deploy.
 

@@ -52,6 +52,20 @@ Base: `https://app.gcworlds.com/api`. Salvo donde se indica, todo requiere sesi�
 | POST | `/domains/:id/dns-plan` · `/auto-configure` · `/verify` | Configurar y verificar |
 | GET / POST / DELETE | `/domains/dns-accounts` | Cuentas de proveedor DNS |
 
+## Facturación
+| Método | Ruta | Uso |
+|---|---|---|
+| GET | `/billing/plans` | Planes visibles con precio y límites |
+| GET | `/billing/plan-config` | Precios y promociones vigentes (sin sesión) |
+| GET | `/billing/plan` | Plan actual, uso y lo que le queda |
+| POST | `/billing/promo/validar` | Validar un código promocional |
+| POST | `/billing/checkout` | `plan` (`PRO`/`ENTERPRISE`), `promoCode` → página de pago |
+| POST | `/billing/plan` | Bajar a `FREE` (confirmación) |
+| POST | `/billing/redeem-gift` | Canjear un código de regalo |
+| GET | `/billing/panel/overview` | Resumen, facturas y método de pago |
+| GET | `/billing/panel/packs` | Paquetes adicionales |
+| POST | `/billing/panel/cancel` · `/reactivate` | Cancelar o reactivar la suscripción (confirmación) |
+
 ## Soporte
 | Método | Ruta | Uso |
 |---|---|---|

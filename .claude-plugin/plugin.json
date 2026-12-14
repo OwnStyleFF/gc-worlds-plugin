@@ -1,8 +1,8 @@
 {
   "name": "gc-worlds-plugin",
   "displayName": "GC Worlds Plugin",
-  "version": "0.3.0",
-  "description": "Asistente de GC Worlds: crea tu cuenta, conecta tu GitHub y crea tu repositorio, publica tu app o servicio en GC Worlds (GC Deploy, túneles y dominios) y reporta fallos al soporte técnico.",
+  "version": "0.4.0",
+  "description": "Asistente de GC Worlds: te ayuda a lograr tu meta con todos sus productos (GC Architect, GC Deploy, túneles, dominios, GC Code, GC Minecraft y más), conecta tu GitHub, te recomienda el plan que te conviene y reporta fallos al soporte técnico.",
   "author": {
     "name": "GC Worlds"
   },
@@ -11,14 +11,18 @@
   "homepage": "https://app.gcworlds.com",
   "repository": "https://github.com/OwnStyleFF/gc-worlds-plugin",
   "keywords": [
+    "architect",
+    "deploy",
+    "dominios",
+    "gc-viewer",
     "gc-worlds",
     "github",
-    "deploy",
     "hosting",
-    "tuneles",
-    "dominios",
-    "soporte",
     "lindsay-ia",
-    "gc-viewer"
+    "minecraft",
+    "planes",
+    "soporte",
+    "suscripcion",
+    "tuneles"
   ]
 }
