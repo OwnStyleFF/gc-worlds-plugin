@@ -1,8 +1,8 @@
 {
   "name": "gc-worlds-plugin",
   "displayName": "GC Worlds Plugin",
-  "version": "0.2.3",
-  "description": "Ayuda a crear tu cuenta de GC Worlds, a usar sus servicios (Lindsay IA, GC Viewer y los que se lancen) y opera el panel contigo en el navegador.",
+  "version": "0.3.0",
+  "description": "Asistente de GC Worlds: crea tu cuenta, conecta tu GitHub y crea tu repositorio, publica tu app o servicio en GC Worlds (GC Deploy, túneles y dominios) y reporta fallos al soporte técnico.",
   "author": {
     "name": "GC Worlds"
   },
@@ -12,9 +12,13 @@
   "repository": "https://github.com/OwnStyleFF/gc-worlds-plugin",
   "keywords": [
     "gc-worlds",
+    "github",
+    "deploy",
+    "hosting",
+    "tuneles",
+    "dominios",
+    "soporte",
     "lindsay-ia",
-    "gc-viewer",
-    "cuenta",
-    "panel"
+    "gc-viewer"
   ]
 }

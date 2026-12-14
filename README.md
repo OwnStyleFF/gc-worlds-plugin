@@ -2,28 +2,30 @@
 
 # GC Worlds Plugin
 
-Ayuda a crear tu cuenta de GC Worlds, a usar sus servicios (Lindsay IA, GC Viewer y los que se lancen) y opera el panel contigo en el navegador integrado.
-
-## Instalar
-
-Descárgalo desde la tienda de plugins de Claude y actívalo en Claude Code. Después, dile a Claude "quiero usar GC Worlds" o "quiero crear mi cuenta".
+El asistente de GC Worlds en Claude. Te ayuda a crear tu cuenta, conectar tu GitHub, crear tu repositorio, publicar tu app o servicio en los servidores de GC Worlds y usar Lindsay IA, GC Viewer y los servicios que se lancen. Opera el panel contigo en el navegador integrado, paso a paso.
 
 ## Qué hace
 
-- Te guía para crear tu cuenta y entrar al panel.
-- Abre el panel en el navegador integrado y puede hacer acciones contigo, paso a paso.
-- Te pide confirmación antes de cualquier cambio: crear, publicar, borrar, pagar.
+- **Cuenta:** te guía para registrarte e iniciar sesión.
+- **GitHub:** vincula tu cuenta de GitHub, crea el repositorio en tu cuenta, sube el código sin secretos e instala la app de GitHub de GC Worlds solo en los repositorios que elijas.
+- **Publicar tu servicio:** lo despliega con GC Deploy o lo expone con un túnel desde tu servidor, le da un subdominio de `gcworlds.com` o tu dominio propio, sigue el despliegue y comprueba que responde.
+- **Soporte:** si algo falla en la plataforma, abre un ticket de soporte técnico por ti, con tu permiso.
 
 ## Qué no hace
 
-- No te pide tu contraseña en el chat. La escribes tú en el navegador.
-- No compra ni paga nada sin tu confirmación del importe y del plan.
-- No muestra datos de otros usuarios.
+- No te pide contraseñas, códigos ni tokens en el chat: los escribes tú en el navegador.
+- No crea, sube, despliega, borra ni paga nada sin que confirmes esa acción.
+- No accede a cuentas, repositorios ni datos de otros usuarios.
+- No sube secretos a GitHub: van en las variables de entorno de GC Deploy.
+
+## Reportes al soporte técnico
+
+El asistente reporta al soporte técnico de GC Worlds lo que esté fuera de lo normal: fallos de infraestructura, opciones inaccesibles, errores y bugs, y también conducta que incumpla las reglas de la plataforma (contenido prohibido, intentos de acceder a datos ajenos, abuso de recursos o fraude). Los reportes se abren como tickets con tu sesión, siempre avisándote antes y mostrándote lo que dirán. Solo contienen hechos; nunca contraseñas, tokens ni datos de terceros. Puedes verlos en la sección Soporte del panel.
 
 ## Datos que envía
 
-- Para crear tu cuenta o iniciar sesión, el plugin envía a la API de GC Worlds (`https://app.gcworlds.com/api`) tu nombre, tu correo y el tipo de cuenta. La contraseña la escribes tú directamente en el navegador.
-- Las acciones que autorizas en tu cuenta se envían al mismo servicio de GC Worlds.
+- **A la API de GC Worlds** (`https://app.gcworlds.com/api`): tu nombre, correo y tipo de cuenta al registrarte; las acciones que autorizas en tu cuenta (apps, servicios, dominios, variables de entorno) y los tickets de soporte.
+- **A GitHub** (`https://github.com`), con tu sesión: el repositorio que creas y el código que subes.
 - El plugin no guarda estos datos. GC Worlds conserva los datos que recibe desde Claude menos de 30 días.
 - No envía datos a ningún otro servicio.
 
