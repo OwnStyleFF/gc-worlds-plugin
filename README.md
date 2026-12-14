@@ -1,4 +1,4 @@
-<p align="center"><img src="icon.png" alt="GC Worlds" width="128"></p>
+<p align="center"><img src=".claude-plugin/icon.png" alt="GC Worlds" width="128"></p>
 
 # GC Worlds Plugin
 

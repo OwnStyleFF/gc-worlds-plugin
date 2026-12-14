@@ -1,11 +1,11 @@
 {
   "name": "gc-worlds-plugin",
   "displayName": "GC Worlds Plugin",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Ayuda a crear tu cuenta de GC Worlds, a usar sus servicios (Lindsay IA, GC Viewer y los que se lancen) y opera el panel contigo en el navegador.",
   "author": {
     "name": "GC Worlds"
   },
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "LicenseRef-GCWorlds"
 }
