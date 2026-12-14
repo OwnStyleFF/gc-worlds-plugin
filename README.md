@@ -20,6 +20,13 @@ Descárgalo desde la tienda de plugins de Claude y actívalo en Claude Code. Des
 - No compra ni paga nada sin tu confirmación del importe y del plan.
 - No muestra datos de otros usuarios.
 
+## Datos que envía
+
+- Para crear tu cuenta o iniciar sesión, el plugin envía a la API de GC Worlds (`https://app.gcworlds.com/api`) tu nombre, tu correo y el tipo de cuenta. La contraseña la escribes tú directamente en el navegador.
+- Las acciones que autorizas en tu cuenta se envían al mismo servicio de GC Worlds.
+- El plugin no guarda estos datos. GC Worlds conserva los datos que recibe desde Claude menos de 30 días.
+- No envía datos a ningún otro servicio.
+
 ## Licencia
 
 Copyright (c) 2026 GC Worlds. Uso permitido según el archivo LICENSE; no se permite modificar ni redistribuir sin autorización de GC Worlds.
